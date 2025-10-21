@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="#FFFFFF"
+    android:layout_margin="5dp"
+    app:cardCornerRadius="25dp">
+
+    <LinearLayout
+        android:id="@+id/newsCardLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="5dp">
+
+        <!-- Image/Video Container -->
+        <LinearLayout
+            android:id="@+id/linearl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                app:cardElevation="0dp"
+                android:layout_margin="10dp"
+                app:cardCornerRadius="20dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/newsImage"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/logo" />
+
+                    <androidx.media3.ui.PlayerView
+                        android:id="@+id/video_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:visibility="gone"
+                        android:layout_marginTop="5dp"
+                        android:scaleType="fitXY"
+                        app:show_buffering="when_playing"
+                        app:resize_mode="fill"
+                        app:controller_layout_id="@layout/custom_exoplayer"
+                        app:show_shuffle_button="true" />
+
+                </FrameLayout>
+
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+        <!-- Tagline Section -->
+        <LinearLayout
+            android:id="@+id/tagline"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:background="#B4000000"
+            android:visibility="gone"
+            android:layout_marginTop="10dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:src="@drawable/logo_wbg" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0"
+                android:text="ప్రజలకు ప్రభుత్వానికి మధ్య వారధి!\nజనుల సమస్యలపై పోరాడె సారధి !"
+                android:textColor="#ECECEC"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:paddingTop="5sp"
+                android:paddingBottom="5sp" />
+
+        </LinearLayout>
+
+        <!-- News Title -->
+        <TextView
+            android:id="@+id/newsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delhi Liquor Scam : ఈడీ అధికారులు బెదిరించడంతోనే కవిత పేరు, సొంత సొమ్ముతోనే పిళ్లై లిక్కర్ వ్యాపారం"
+            android:textColor="#393838"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:paddingStart="5dp"
+            android:paddingEnd="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="10dp" />
+
+        <!-- News Description -->
+        <TextView
+            android:id="@+id/newsDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="దిల్లీ లిక్కర్ స్కామ్ కేసులో మరో పరిణామం చోటుచేసుకుంది. ఈ స్కామ్ లో అరుణ్ పిళ్లై ఎమ్మెల్సీ కవిత ప్రతినిధి కాదని పిళ్లై తరఫు న్యాయవాది కోర్టులో వాదనలు వినిపించారు. ఈడీ అధికారులు అరెస్టు చేస్తామని బెదిరించడంతోనే పిళ్లై కవిత పేరు చెప్పారని వాదించారు."
+            android:textColor="#171717"
+            android:textSize="15sp"
+            android:layout_marginTop="5dp"
+            android:paddingStart="15dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="10dp" />
+
+        <!-- Bottom Action Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/time_news"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Time"
+                android:textSize="15sp"
+                android:layout_marginTop="5dp"
+                android:paddingStart="16dp" />
+
+            <com.like.LikeButton
+                android:id="@+id/like"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="5dp"
+                app:unlike_drawable="@drawable/heart"
+                app:like_drawable="@drawable/heart_like"
+                app:icon_size="25dp"
+                app:circle_start_color="@color/background_color"
+                app:circle_end_color="@color/background_color"
+                app:anim_scale_factor="5" />
+
+            <ImageView
+                android:id="@+id/shareItem"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginLeft="10dp"
+                android:src="@drawable/ic_share_black_24dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

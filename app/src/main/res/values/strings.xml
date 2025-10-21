@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">జనంకోసం</string>
+
+    <string name="title_activity_login">Sign in</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="mobile">Mobile Number</string>
+    <string name="title_activity_main_screen">MainScreen</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="hello_world">Hello world!</string>
+    <string name="action_settings">Settings</string>
+    <string name="email">Email Id</string>
+    <string name="passowrd">Password</string>
+    <string name="login">LOGIN</string>
+    <string name="show_pwd">Show Password</string>
+    <string name="hide_pwd">Hide Password</string>
+    <string name="forgot">Forgot password?</string>
+    <string name="closebutton">Close Button for Activity</string>
+    <string name="newUser">Not a Member yet? Sign Up here.</string>
+    <string name="fullName">Full Name</string>
+    <string name="mobileNumber">Mobile Number</string>
+    <string name="location">Location</string>
+    <string name="confirmPassword">Confirm Password</string>
+    <string name="terms_conditions">By clicking SignUp you agree all the Terms and Conditions.</string>
+    <string name="signUp">SIGN UP</string>
+    <string name="already_user">Already have Account? Login here.</string>
+    <string name="registered_emailid">Please enter your Registered Email Id below:</string>
+    <string name="submit">SUBMIT</string>
+    <string name="back">BACK</string>
+    <string name="title_activity_navigation">NavigationActivity</string>
+    <string name="facebook_app_id">1176780253501304</string>
+    <string name="facebook_client_token">c8279f72ee098a342025de1771c50b5c</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="aboutus">ప్రజల సమస్యలని తెలుసుకోవడం ప్రభుత్వాల బాధ్యత. కానీ కొని సార్లు ఆ ప్రభుత్వాలు జనులని విస్మరిస్తాయి.
+    ప్రభుత్వం చేస్తున్న పనులపై మీడియా నిఘా ఉండాలి. మీడియా ప్రజల ముఖ్యమైన సమస్యల గురించి ప్రభుత్వాలు శ్రద్ధ వహించేలా చూడాలి మరియు ప్రభుత్వానికి  ప్రజలకు మధ్య వారధి అవ్వాలి .
+
+    అందుకే మేము మీ ముందుకు  జనం కోసం అనే యాప్ తో వస్తున్నాము  ...
+    ప్రజలకు ప్రభుత్వానికి మధ్య వారధి.
+    జనుల సమస్యలను తీర్చే సారధి..!!! మా ఈ యాప్.
+
+    మీ సమస్యలు తీరే వరకు ప్రభుత్వాన్ని నిద్రపోనివ్వము..
+    మీ సమస్యను ప్రపంచానికి తెలిచేస్తాం.
+    దానికి పరిష్కార మార్గాలు వెతుకుతాం</string>
+    <!-- TODO: Remove or change this placeholder text -->
+</resources>

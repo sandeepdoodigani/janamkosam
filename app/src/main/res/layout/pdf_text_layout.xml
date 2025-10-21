@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:id="@+id/newsDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/linearl"
+
+        android:layout_marginTop="5dp"
+        android:textSize="15sp"
+        android:textColor="#171717"
+        android:paddingStart="15dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="10dp"
+        android:layout_marginBottom="10dp"
+        android:text="దిల్లీ లిక్కర్ స్కామ్ కేసులో మరో పరిణామం చోటుచేసుకుంది. ఈ స్కామ్ లో అరుణ్ పిళ్లై ఎమ్మెల్సీ కవిత ప్రతినిధి కాదని పిళ్లై తరఫు న్యాయవాది కోర్టులో వాదనలు వినిపించారు. ఈడీ అధికారులు అరెస్టు చేస్తామని బెదిరించడంతోనే పిళ్లై కవిత పేరు చెప్పారని వాదించారు." />
+    <TextView
+        android:layout_width="wrap_content"
+        android:textSize="15sp"
+        android:id="@+id/time_news"
+        android:layout_marginTop="5dp"
+        android:layout_weight="1"
+        android:paddingStart="16dp"
+        android:gravity="bottom"
+        android:text="Time"
+        android:layout_marginBottom="20dp"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

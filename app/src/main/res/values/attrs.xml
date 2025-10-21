@@ -1,0 +1,17 @@
+<resources>
+    <declare-styleable name="CircleProgressBar">
+        <attr name="min" format="integer" />
+        <attr name="max" format="integer" />
+        <attr name="progress" format="integer" />
+        <attr name="progressbarColor" format="color" />
+        <attr name="progressBarThickness" format="dimension" />
+        <attr name="android:color"/>
+
+        <attr format="float" name="alpha"/>
+        <attr name="android:alpha"/>
+
+        <attr format="float" name="lStar"/>
+
+    </declare-styleable>
+
+</resources>

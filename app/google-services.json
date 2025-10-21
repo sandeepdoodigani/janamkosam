@@ -1,0 +1,66 @@
+{
+  "project_info": {
+    "project_number": "693649037292",
+    "firebase_url": "https://janam-kosam-2cb0f-default-rtdb.firebaseio.com",
+    "project_id": "janam-kosam-2cb0f",
+    "storage_bucket": "janam-kosam-2cb0f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:693649037292:android:5848f7772ae8d5455392c9",
+        "android_client_info": {
+          "package_name": "com.example.janamkosamadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzIgwwj1_0JFrVXZjxDOJ3p2w-lZ3pTlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:693649037292:android:c9ab203e104d59125392c9",
+        "android_client_info": {
+          "package_name": "com.userapp.janamkosam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "693649037292-175di7d7tmkvgtskq9bn855e2hmle386.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.userapp.janamkosam",
+            "certificate_hash": "2df9af8e0be083bad0119058887d8aa3279a4242"
+          }
+        },
+        {
+          "client_id": "693649037292-egp842a4k527kh4r31f9qh7o2h1v5mo7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.userapp.janamkosam",
+            "certificate_hash": "202abfb0f8ec60afae128a3b19ea43351f20371b"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzIgwwj1_0JFrVXZjxDOJ3p2w-lZ3pTlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

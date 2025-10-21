@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">#FAF8F8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorPrimaryDark">#F8F8F8</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:colorBackground">#F8F8F8</item>
+        <item name="background">@android:color/transparent</item>
+        <item name="actionBarTheme">@style/AppTheme.AppBarOverlay</item>
+    </style>
+</resources>
